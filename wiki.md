@@ -14,7 +14,7 @@
    - [Receptor de Temperatura](#interfaz-hmi)
    - [Comunicación entre sesiones y api](#implementación-en-OpenPLC)
 4. [Validación del Sistema](#validación-del-sistema)
-   - [Pruebas de Simulación](#pruebas-de-simulación)
+   - [Pruebas de Prototipo](#pruebas-de-simulación)
 6. [Conclusiones](#conclusiones)
 7. [Referencias](#referencias)
 
